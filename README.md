@@ -118,8 +118,8 @@ python api_yamdb\manage.py download api_yamdb\static\data
 
 ## Команда проекта
 
-👨‍💻 Мезер Андрей (teamlead, dev-1). Контакты: [GitHub](https://github.com/AnMezer)
+- Мезер Андрей (teamlead, dev-1). Контакты: [GitHub](https://github.com/AnMezer)
 
-👨‍💻 Мамаков Алексей (dev-2). Контакты: [GitHub](https://github.com/KvazyModa00)
+- Мамаков Алексей (dev-2). Контакты: [GitHub](https://github.com/KvazyModa00)
 
-👩‍💻 Колесникова Татьяна (dev-3). Контакты: [GitHub](https://github.com/kolesnikova123/)
+- Колесникова Татьяна (dev-3). Контакты: [GitHub](https://github.com/kolesnikova123/)
